@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Para a Minha Harley</title>
+    <meta
+      name="description"
+      content="Uma carta de amor digital, feita como uma viagem pelas nossas memórias."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-live="polite">
+      <div class="preloader__content">
+        <div class="preloader__heart">❤️</div>
+        <p class="preloader__title">Para Ti, Meu Amor</p>
+        <p class="preloader__text">Carregando as nossas memórias...</p>
+      </div>
+    </div>
+
+    <div class="ambient" aria-hidden="true">
+      <canvas id="particles"></canvas>
+      <div class="light light-a"></div>
+      <div class="light light-b"></div>
+      <div class="light light-c"></div>
+    </div>
+
+    <main>
+      <section class="hero section" id="entrada">
+        <div class="hero__content reveal">
+          <p class="kicker">❤️ Para a Minha Harley ❤️</p>
+          <div class="portrait-frame">
+  <img
+src="images\Foto capa.jpeg"
+alt="J & H"
+class="hero-photo">
+          </div>
+          <h1>"Everything happens for a reason and I’ll be forever grateful that you happenned in my life."</h1>
+          <p class="hero__subtitle">
+            Porque tu mereces ser reconquistada todos os dias, allow me to try to do so today. Aperte o cinto
+            (do coração) e desfrute desta viagem.
+          </p>
+          <div class="relationship-counter reveal" aria-live="polite">
+            <h3>Estamos juntos há ❤️</h3>
+            <div class="relationship-counter__grid" id="relationshipCounter">
+              <span class="relationship-counter__item">
+                <strong id="counterYears">0</strong>
+                <small>anos</small>
+              </span>
+              <span class="relationship-counter__item">
+                <strong id="counterMonths">0</strong>
+                <small>meses</small>
+              </span>
+              <span class="relationship-counter__item">
+                <strong id="counterDays">0</strong>
+                <small>dias</small>
+              </span>
+            </div>
+          </div>
+          <a class="button button--primary" id="enterWorldButton" href="#historia">❤️ Entrar no Nosso Mundo ❤️</a>
+        </div>
+      </section>
+
+      <section class="section story" id="historia">
+        <div class="section__inner two-column">
+          <div class="copy reveal">
+            <p class="kicker">2. Nossa História</p>
+            <h2>📖 Como Tudo Começou</h2>
+            <p class="quote">E pensar que tudo começaria de apenas um KitKat.</p>
+            <p>
+              Entre provocações e piadas surgia timidamente um sentimento que se aumentaria exponencialmente dias
+              após dias. Olhar para ti significava não mais olhar para uma pessoa qualquer mas sim olhar para alguém
+              que, sem eu entender o porquê, já fazia-se constantemente presente nos meus sonhos. Um olhar de admiração, um olhar de
+              respeito e um olhar de "damn! Eu tô caidinho por ela"
+            </p>
+          </div>
+          <div class="memory-stack reveal">
+  <img
+src="images\Foto história 01.jpeg"
+alt="Entre sorrisos bobos"
+class="story-photo tilted">
+  <img
+src="images\Foto história 02.jpeg"
+alt="e olhares profundos"
+class="story-photo tilted tilted--right">
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="galeria">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="kicker">3. Galeria das Nossas Memórias</p>
+            <h2>📸 Alguns Momentos Que Guardarei Para Sempre</h2>
+          </div>
+
+          <div class="gallery" aria-label="Galeria de memórias">
+            <button
+              class="gallery-card reveal"
+              data-title="Foto 01"
+              data-caption="Eu penso que antes de chegarmos aqui no Cais99 estávamos entre amigos num outro lugar e tu havias chegado tarde. Surpreendentemente ou não, eu não me recordo de nada sobre o tal outro lugar e apenas guardo em minha memória o momento em que estivemos juntos cá até bem tarde. Talvez porque o meu dia apenas tenha começado nesse exacto momento."
+            >
+            <img src="images\Foto 01.jpeg" alt="Foto 01">
+            <span>Foto 01</span>
+            </button>
+            <button
+              class="gallery-card reveal"
+              data-title="Foto 02"
+              data-caption="É chegado o dia em que comemoramos o teu aniversário e durante o momento em que estive ao seu lado eu só conseguia pensar em dizer algo 'Eu te Amo', três palavras apenas mas que tive que ensaia-las quando fingi ir ao WC e ainda assim não as conseguia dizer sem ser tomado pela onda de sentimentos em volta destas palavras. Daí que preferi dizê-lo ao teu ouvido pois olhando para ti, não só a minha boca diria essas palavras como também os meus olhos iriam querer dizê-las."
+            >
+            <img src="images\Foto 02.jpeg" alt="Foto 02">  
+            <span>Foto 02</span>
+            </button>
+            <button
+              class="gallery-card reveal"
+              data-title="Foto 03"
+              data-caption="Well, this one is just the definition of cuteness. That’s why it’s in the background of our chat."
+            >
+                        <img src="images\Foto 03.jpeg" alt="Foto 03">  
+            <span>Foto 03</span>
+            </button>
+            <button
+              class="gallery-card reveal"
+              data-title="Foto 04"
+              data-caption="Bem, o amor não só se sente como também se faz sentir. E eu adoro sentir e fazer sentir o meu amor por ti em ti. Eu costumo dizer que 'natural não treme' e tu, minha querida, naturalmente és uma diva; Nb: roupas são coisas artificiais.&#10;&#10;Eu desejo tudo em si e toda parte de si, não de uma forma gentil e muito menos fofa, mas de uma forma que te faça gritar pelo meu nome, pedir que eu pare e desejar que eu continue."
+            >
+             <img src="images\Foto 04.jpeg" alt="Foto 04"> 
+            <span>Foto 04</span>
+            </button>
+            <button
+              class="gallery-card reveal"
+              data-title="Foto 05"
+              data-caption="Sendo honesto eu já não me recordo de muita coisa que aconteceu nesse dia, mas sei que o dia foi incrível pois estava contigo"
+            >
+             <img src="images\Foto 05.jpeg" alt="Foto 05"> 
+            <span>Foto 05</span>
+            </button>
+          </div>
+
+          <p class="gallery-final reveal">
+            Estes são só alguns momentos  memoráveis que apresento dentro de mais de 2 anos de convivência contigo.
+            Espero que possamos criar muito mais momentos inesquecíveis nos próximos anos que estão por vir
+          </p>
+        </div>
+      </section>
+
+      <section class="section love-list" id="amo">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="kicker">❤️ 5 Razões Pelas Quais Me Apaixono por Ti Todos os Dias</p>
+            <p class="love-intro">"Há coisas que o tempo não diminui. Pelo contrário, faz-me admirá-las ainda mais. Descobre algumas delas. ❤️"</p>
+          </div>
+          <div class="love-accordion reveal" id="loveAccordion">
+            <article class="love-card">
+              <button class="love-card__trigger" type="button" aria-expanded="false">
+                <span>🌹 ① Quem Tu És</span>
+                <span class="love-card__arrow" aria-hidden="true">▼</span>
+              </button>
+              <div class="love-card__content">
+                <p>
+                  Tu és uma garota incrível e eu sou muito sortudo por te ter, és carinhosa, és sentimental, és
+                  estupidamente linda, estás te tornando um mulheraço, és companheira, és uma boa filha, uma boa irmã,
+                  uma boa pessoa em geral. E eu aqui apresento apenas as tuas qualidades, não porque não tens defeitos
+                  que sejam do meu conhecimento (tens, sim) mas porque eu te amo assim como tu és, com todas as tuas
+                  qualidades e todos os teus defeitos de tal forma que estes últimos passam a ser irrelevantes.
+                </p>
+              </div>
+            </article>
+            <article class="love-card">
+              <button class="love-card__trigger" type="button" aria-expanded="false">
+                <span>❤️ ② O Teu Coração</span>
+                <span class="love-card__arrow" aria-hidden="true">▼</span>
+              </button>
+              <div class="love-card__content">
+                <p>Again, tu és uma boa pessoa e eu admiro muito isso em ti</p>
+              </div>
+            </article>
+            <article class="love-card">
+              <button class="love-card__trigger" type="button" aria-expanded="false">
+                <span>😊 ③ O Teu Sorriso</span>
+                <span class="love-card__arrow" aria-hidden="true">▼</span>
+              </button>
+              <div class="love-card__content">
+                <p>
+                  Bem, o teu sorriso dispensa comentários e só gera ciúmes em mi quando mostrado para as outras pessoas
+                  por tão fascinante ele é
+                </p>
+              </div>
+            </article>
+            <article class="love-card">
+              <button class="love-card__trigger" type="button" aria-expanded="false">
+                <span>💫 ④ A Tua Presença</span>
+                <span class="love-card__arrow" aria-hidden="true">▼</span>
+              </button>
+              <div class="love-card__content">
+                <p>
+                  Não a da faculdade (pois tu situação aí é triste)  mas sim a tua presença em qualquer lugar pois é dito
+                  ‘Não importa onde esteja, apenas esteja com a pessoa certa’. Tu és esta pessoa para mim.
+                </p>
+              </div>
+            </article>
+            <article class="love-card">
+              <button class="love-card__trigger" type="button" aria-expanded="false">
+                <span>🌷 ⑤ A Tua Forma de Amar</span>
+                <span class="love-card__arrow" aria-hidden="true">▼</span>
+              </button>
+              <div class="love-card__content">
+                <p>
+                  I mean I love the way you love me, a tua timidez, as tuas palhaçadas, a tua inteligência emocional em
+                  conseguir expor (embora tarde) o que te aflinge o nosso relacionamento.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section present" id="presente">
+        <div class="section__inner present__panel reveal">
+          <p class="kicker">5. Vivendo o Presente</p>
+          <h2>🌅 O Próximo Capítulo</h2>
+          <p>
+            Bem, olho para atrás e vejo diversos momentos em que estávamos bastante unidos e demonstrando o amor que
+            sentimos um pelo o outro.
+          </p>
+          <p>
+            Vendo o presente, percebo que o amor não é o mesmo (é maior) mas não temos tido muito tempo (ou se dado o
+            tempo) para demonstrá-lo um ao outro. Claro que todo relacionamento tem fases, e nosso não seria diferente
+            mas eu sou diferente e tu és especial por isso temos que fazer diferente (emoji de um filósofo). Daí que
+            mais que promessas, mais que lamentações sobre o que aconteceu ou deixou de acontecer, eu proponho que
+            vivamos o presente da melhor forma possível a fim de podermos novamente olhar para trás e enchermo-nos de
+            alegria com o que vemos.
+          </p>
+          <p>
+            É natural que as ambições mudem ao longo do tempo, que o foco e/ou ambiente altere mas daí que surge a
+            necessidade da adaptação, como dizia Darwin ‘L'espèce qui ne s'adapte pas à la nature meurt.’ e meu amor
+            por ti está tipo Invincible (terias que assistir a série para entender essa referência).
+          </p>
+          <p class="quote">
+            "O amor não vive apenas dos sentimentos que surgem naturalmente. Vive também das escolhas que fazemos para
+            cuidar dele." E eu escolho continuar a cuidar do nosso.
+          </p>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="acredito">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="kicker">6. Porque Ainda Acredito em Nós</p>
+            <h2>💌 Abra a carta.</h2>
+          </div>
+          <button class="envelope reveal" id="openLetter" aria-expanded="false">
+            <span class="envelope__flap"></span>
+            <span class="envelope__body"></span>
+            <span class="envelope__seal">❤</span>
+          </button>
+          <article class="letter" id="letter">
+            <p>
+              Os relacionamentos não são feitos apenas dos momentos em que tudo parece perfeito. São feitos também da
+              vontade de continuar, de melhorar, de compreender e de crescer juntos.
+            </p>
+            <p>
+              Se alguma vez parecer que a distância entre nós aumentou, quero que saibas que o meu desejo não é
+              afastar-me, mas aproximar-me ainda mais. Não quero viver apenas das memórias que já construímos; quero
+              construir muitas outras.
+            </p>
+            <p>
+              Quero voltar a surpreender-te, voltar a criar momentos especiais e encontrar novas formas de demonstrar
+              o quanto és importante para mim.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section invitation" id="convite">
+        <div class="section__inner invitation__panel reveal">
+          <p class="kicker">7. O Meu Convite</p>
+          <button class="button button--primary" id="inviteButton">Aceitas continuar esta aventura comigo?</button>
+          <p class="invite-message" id="inviteMessage">
+            Com mais conversa, mais risos, mais provocações, mais tempo de qualidade, mais carinho e mais experiências para
+            partilharmos. Porque aquilo que temos merece ser cultivado todos os dias.
+          </p>
+        </div>
+      </section>
+
+      <section class="secret-section" id="surpresa">
+        <div class="section__inner secret-section__inner reveal">
+          <button class="secret-button" id="secretButton">✨ Não cliques aqui</button>
+          <div class="secret-message" id="secretMessage" aria-hidden="true">
+            <p>Sabia que ias clicar. 😂</p>
+            <p>Mas já que chegaste até aqui...</p>
+            <p>Obrigado por cada conversa.</p>
+            <p>Obrigado por cada sorriso.</p>
+            <p>Obrigado por cada momento.</p>
+            <p>Mesmo quando a vida fica corrida, continuo a escolher-te.</p>
+            <p>E espero continuar a construir muitas memórias contigo.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section finale" id="final">
+        <div class="section__inner finale__inner reveal">
+          <p class="kicker">8. Mensagem Final</p>
+          <button class="button button--ghost" id="finalButton">Abrir</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel" role="document">
+        <button class="modal__close" data-close-modal aria-label="Fechar">×</button>
+        <p class="modal__memory" id="modalMemory">Memória 1 de 5 ❤️</p>
+        <figure class="modal__figure">
+          <img class="modal__image" id="modalImage" src="" alt="" />
+        </figure>
+        <h3 class="modal__title" id="modalTitle">Foto</h3>
+        <p class="modal__caption" id="modalCaption"></p>
+        <div class="modal__nav" aria-label="Navegação da galeria">
+          <button class="modal__nav-button" id="modalPrev" type="button">Anterior</button>
+          <button class="modal__nav-button" id="modalNext" type="button">Seguinte</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="final-overlay" id="finalOverlay" aria-hidden="true" role="dialog" aria-modal="true">
+      <button class="final-overlay__close" id="closeFinal" aria-label="Fechar">×</button>
+      <div class="final-overlay__message">
+        <p>Tu continuas a ser a minha favorita.</p>
+        <strong>Eu Te Amo. ❤️</strong>
+      </div>
+    </div>
+
+    <audio id="loveSong" src="music/nosso acústico.m4a" preload="auto" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
