@@ -15,6 +15,15 @@
   box-sizing: border-box;
 }
 
+img,
+picture,
+figure,
+video,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -295,13 +304,15 @@ p {
   font: 900 1rem/1 Inter, sans-serif;
   box-shadow: 0 18px 54px rgba(143, 41, 78, 0.12);
   transition: transform 260ms ease, box-shadow 260ms ease, filter 260ms ease;
-}
+    overflow: hidden;
+    display: grid;
+  }
 
-.gallery-card:nth-child(even) {
-  transform: translateY(2rem);
-}
-
-.gallery-card:hover {
+  .gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   transform: translateY(-0.35rem) scale(1.015);
   filter: brightness(1.03);
   box-shadow: 0 26px 70px rgba(143, 41, 78, 0.2);
@@ -795,6 +806,91 @@ p {
 
   .gallery-card {
     min-height: 240px;
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: 3rem 1rem 2rem;
+  }
+
+  .hero__content {
+    gap: 1rem;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 8vw, 3.4rem);
+  }
+
+  .portrait-frame {
+    width: min(80vw, 280px);
+  }
+
+  .relationship-counter__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .relationship-counter__item {
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 16px;
+  }
+
+  .gallery {
+    gap: 0.85rem;
+  }
+
+  .gallery-card {
+    min-height: 200px;
+  }
+
+  .memory-stack {
+    min-height: auto;
+    height: auto;
+  }
+
+  .tilted,
+  .tilted--right {
+    position: static;
+    width: 100%;
+    transform: none;
+    top: auto;
+    left: auto;
+    right: auto;
+  }
+
+  .memory-stack {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .love-card__trigger {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .love-card__arrow {
+    margin-top: 0.65rem;
+  }
+
+  .present__panel,
+  .invitation__panel,
+  .letter,
+  .modal__panel {
+    padding: 1.2rem;
+  }
+
+  .modal__panel {
+    max-height: 92vh;
+  }
+
+  .final-overlay__message p,
+  .final-overlay__message strong {
+    font-size: clamp(2rem, 7vw, 3.4rem);
   }
 }
 
